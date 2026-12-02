@@ -13,7 +13,7 @@ description: Spectral analysis of fake news propagation.
 img: /assets/img/projects/graph/spectral-analysis-of-fake-news-propagation/spectral_fake_news.png
 importance: 2
 category: Graph
-# github: https://github.com/Weibin44/Moment-guided-graph-sampling
+github: https://github.com/Weibin44/Spectral-Analysis-of-Fake-News-Propagation
 paper_url: https://arxiv.org/abs/2605.13861
 toc:
   - name: Overview
@@ -22,9 +22,10 @@ toc:
 
 ## Overview
 
-This project explores spectral analysis of fake news propagation. 
+This project explores spectral analysis of fake news propagation.
+
+[Paper](https://arxiv.org/abs/2605.13861) · [Code](https://github.com/Weibin44/Spectral-Analysis-of-Fake-News-Propagation)
 
 ## Illustration
 
 {% include pdf_preview.liquid path="/assets/img/projects/graph/spectral-analysis-of-fake-news-propagation/spectral_fake_news.pdf" caption="Moment changes overview." width="400px" %}
-
